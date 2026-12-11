@@ -1,49 +1,33 @@
-Dev em desenvolvimento
+### Olá! Eu sou a Poliana Elizabeth 👋
 
-# Olá! Eu sou a Poliana Elizabeth
-
-Seja muito bem-vindo(a) ao meu perfil no GitHub! 
-
-## Sobre mim
-
-- Estudante de **Desenvolvimento Back End** e **Análise de dados**;
-- Focada em **python** e **MySQL**;
-- Tenho uma base de **Front End** com **HTML**, **CSS** e **JavaScript**;
-- Gosto de aprender novas tecnologias e compartilhar meu conhecimento.
-
-## Tecnologias & Ferramentas
-
-[![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![MySQL Badge](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)]()
-[![JavaScript Badge](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)]()
-[![HTML5 Badge](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)]()
-[![CSS3 Badge](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)]()
-
-## O que estou fazendo
-
-- Aprofundando meus estudos em **análise de dados**, **IA** e **python**;
-- Trabalhando em projetos pessoais para praticar e melhorar minhas habilidades;
-- Aprendendo mais sobre **Boas Práticas** de código, organização de projetos.
-- Explorando **Testes Automatizados** e ferramentas de integração contínua.
-
-## Projetos em destaque
-
-- [**Meu Repositório de Estudos**](https://github.com/Polianaelizabeth?tab=repositories): Reunião de projetos e códigos que desenvolvo enquanto estudo.
-
-## Como me encontrar
-
-- **LinkedIn**: [Poliana Elizabeth](https://www.linkedin.com/in/polianaelizabeth/)  
-- **GitHub**: [github.com/Polianaelizabeth](https://github.com/Polianaelizabeth)  
-- **Email**: polianaelizabeth@gmail.com
-
-## Curiosidades
-
-- Amo desafios que envolvam lógica de programação;
-- Estou sempre em busca de novos conhecimentos e tecnologias;
-- Adoro compartilhar o que aprendo com a comunidade.
+Graduanda em **Análise e Desenvolvimento de Sistemas (ADS)**, com foco em **Análise de Dados, Business Intelligence (BI), Automação de Processos e Suporte de Sistemas**.
 
 ---
 
-> _“A melhor maneira de prever o futuro é inventá-lo.”_ – Alan Kay
+### 🚀 O que eu faço
+- 📊 **Business Intelligence & Visualização:** Criação de dashboards executivos no **Power BI** (Power Query, modelagem e medidas **DAX**) e aplicações interativas em **Streamlit**.
+- 🐍 **Análise & Automação de Dados:** Tratamento, limpeza e cruzamento de bases com **Python (Pandas, OpenPyXL)** e **Excel Avançado**.
+- 🗄️ **Bancos de Dados:** Consultas analíticas, agregações e regras de negócio em **SQL (SQLite / MySQL)**.
+- 🖥️ **Suporte Técnico & Sistemas:** Diagnóstico operacional, ambientes Windows, redes (TCP/IP) e sustentação de sistemas digitais.
 
-Muito obrigada pela visita! Fique à vontade para explorar meus repositórios e contribuir. Qualquer dúvida ou sugestão, estou disponível para conversar!
+---
+
+### 🛠️ Stack Técnica
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📌 Projeto em Destaque
+- **[Análise Operacional e Financeira de E-commerce](https://github.com/Polianaelizabeth/analise-operacional-ecommerce):** Pipeline ponta a ponta (`Python` → `SQLite` → `Excel` → `Streamlit` → `Power BI`) analisando 1.000 pedidos, faturamento entregue (`R$ 343,3 mil`), receita perdida por cancelamentos (`R$ 37,7 mil`) e SLA logístico por estado (`6,08 dias`).
+
+---
+
+### 📫 Contato
+- **LinkedIn:** [linkedin.com/in/polianaefsilva](https://www.linkedin.com/in/polianaefsilva/)
+- **E-mail:** polianaelizabeth@gmail.com
